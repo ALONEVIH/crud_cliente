@@ -1,0 +1,10 @@
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Maria Silva', '10619244881', 6500.0, TIMESTAMP WITH TIME ZONE '1994-07-20T10:30:00Z', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('João Pedro', '10619244882', 4200.0, TIMESTAMP WITH TIME ZONE '1988-03-15T10:30:00Z', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Ana Clara', '10619244883', 8900.0, TIMESTAMP WITH TIME ZONE '1991-11-05T10:30:00Z', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Carlos Eduardo', '10619244884', 3500.0, TIMESTAMP WITH TIME ZONE '1980-01-22T10:30:00Z', 3);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Fernanda Souza', '10619244885', 7100.0, TIMESTAMP WITH TIME ZONE '1996-09-12T10:30:00Z', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Rafael Mendes', '10619244886', 5400.0, TIMESTAMP WITH TIME ZONE '1985-06-30T10:30:00Z', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Juliana Costa', '10619244887', 9300.0, TIMESTAMP WITH TIME ZONE '1992-04-18T10:30:00Z', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Lucas Oliveira', '10619244888', 2800.0, TIMESTAMP WITH TIME ZONE '1999-12-03T10:30:00Z', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Patrícia Lima', '10619244889', 6000.0, TIMESTAMP WITH TIME ZONE '1987-08-25T10:30:00Z', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Bruno Rocha', '10619244890', 4750.0, TIMESTAMP WITH TIME ZONE '1990-02-14T10:30:00Z', 1);
